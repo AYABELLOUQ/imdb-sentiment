@@ -1,0 +1,45 @@
+{
+  "model": "cnn1d",
+  "embedding_mode": "w2v_frozen",
+  "embedding": "word2vec-google-news-300",
+  "w2v_vocab_coverage": 0.906,
+  "trainable_params_final": 486273,
+  "total_params": 12487041,
+  "hyperparameters": {
+    "spatial_dropout": 0.30000000000000004,
+    "dropout": 0.2,
+    "dense_units": 64,
+    "l2": 0.0,
+    "lr": 0.0023194730519420412,
+    "weight_decay": 0.001,
+    "filters": 128,
+    "kernel_sizes": [
+      3,
+      4,
+      5
+    ],
+    "conv_layers": 1
+  },
+  "tuning": null,
+  "epochs_run": 7,
+  "train_minutes_cpu": 17.3,
+  "inference_ms_per_review_cpu": 1.038,
+  "val": {
+    "accuracy": 0.9109,
+    "roc_auc": 0.9702
+  },
+  "test": {
+    "accuracy": 0.9046,
+    "precision": 0.8865,
+    "recall": 0.9289,
+    "f1": 0.9072,
+    "roc_auc": 0.9683,
+    "confusion_matrix": {
+      "tn": 2174,
+      "fp": 296,
+      "fn": 177,
+      "tp": 2312
+    },
+    "n": 4959
+  }
+}

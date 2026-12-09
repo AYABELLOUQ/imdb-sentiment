@@ -1,0 +1,45 @@
+{
+  "model": "cnn1d",
+  "embedding_mode": "random",
+  "embedding": "random init (trainable)",
+  "w2v_vocab_coverage": 0.906,
+  "trainable_params_final": 12486273,
+  "total_params": 12487041,
+  "hyperparameters": {
+    "spatial_dropout": 0.30000000000000004,
+    "dropout": 0.2,
+    "dense_units": 64,
+    "l2": 0.0,
+    "lr": 0.0023194730519420412,
+    "weight_decay": 0.001,
+    "filters": 128,
+    "kernel_sizes": [
+      3,
+      4,
+      5
+    ],
+    "conv_layers": 1
+  },
+  "tuning": null,
+  "epochs_run": 5,
+  "train_minutes_cpu": 17.2,
+  "inference_ms_per_review_cpu": 1.071,
+  "val": {
+    "accuracy": 0.9074,
+    "roc_auc": 0.9684
+  },
+  "test": {
+    "accuracy": 0.902,
+    "precision": 0.9274,
+    "recall": 0.873,
+    "f1": 0.8994,
+    "roc_auc": 0.9677,
+    "confusion_matrix": {
+      "tn": 2300,
+      "fp": 170,
+      "fn": 316,
+      "tp": 2173
+    },
+    "n": 4959
+  }
+}

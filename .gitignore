@@ -1,0 +1,10 @@
+# dataset (download from Kaggle, see README) and Word2Vec vectors
+data/*.csv
+*.bin
+*.bin.gz
+*.gz
+# caches: token ids, embedding matrix, tuner trials, model checkpoints (~150 MB each)
+cache/
+*.keras
+__pycache__/
+.ipynb_checkpoints/

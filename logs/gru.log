@@ -1,0 +1,218 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796672821.095750     733 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796672822.120650     733 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+train (39665, 300) val (4958, 300) test (4959, 300) | w2v coverage 90.6%
+
+Search: Running Trial #1
+
+Value             |Best Value So Far |Hyperparameter
+0.3               |0.3               |spatial_dropout
+0.2               |0.2               |dropout
+64                |64                |dense_units
+0                 |0                 |l2
+0.0023195         |0.0023195         |lr
+0.001             |0.001             |weight_decay
+64                |64                |rnn_units
+1                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 29s - 464ms/step - accuracy: 0.6679 - auc: 0.7386 - loss: 0.5978 - val_accuracy: 0.8284 - val_auc: 0.9112 - val_loss: 0.4149
+Epoch 2/2
+63/63 - 42s - 668ms/step - accuracy: 0.8035 - auc: 0.8848 - loss: 0.4282 - val_accuracy: 0.8655 - val_auc: 0.9374 - val_loss: 0.3222
+
+Trial 1 Complete [00h 01m 22s]
+val_accuracy: 0.8654699325561523
+
+Best val_accuracy So Far: 0.8654699325561523
+Total elapsed time: 00h 01m 22s
+
+Search: Running Trial #2
+
+Value             |Best Value So Far |Hyperparameter
+0.2               |0.3               |spatial_dropout
+0.2               |0.2               |dropout
+128               |64                |dense_units
+1e-05             |0                 |l2
+0.002459          |0.0023195         |lr
+0.0001            |0.001             |weight_decay
+128               |64                |rnn_units
+1                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 55s - 873ms/step - accuracy: 0.6808 - auc: 0.7656 - loss: 0.5773 - val_accuracy: 0.7888 - val_auc: 0.9225 - val_loss: 0.4546
+Epoch 2/2
+63/63 - 52s - 823ms/step - accuracy: 0.8357 - auc: 0.9145 - loss: 0.3798 - val_accuracy: 0.8699 - val_auc: 0.9467 - val_loss: 0.3145
+
+Trial 2 Complete [00h 02m 17s]
+val_accuracy: 0.8699072003364563
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 03m 40s
+
+Search: Running Trial #3
+
+Value             |Best Value So Far |Hyperparameter
+0.3               |0.2               |spatial_dropout
+0.2               |0.2               |dropout
+32                |128               |dense_units
+1e-05             |1e-05             |l2
+0.0025416         |0.002459          |lr
+0.001             |0.0001            |weight_decay
+64                |128               |rnn_units
+1                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 29s - 456ms/step - accuracy: 0.6867 - auc: 0.7624 - loss: 0.5820 - val_accuracy: 0.7674 - val_auc: 0.9192 - val_loss: 0.4738
+Epoch 2/2
+63/63 - 24s - 382ms/step - accuracy: 0.8207 - auc: 0.8959 - loss: 0.4135 - val_accuracy: 0.8612 - val_auc: 0.9389 - val_loss: 0.3409
+
+Trial 3 Complete [00h 00m 53s]
+val_accuracy: 0.8612343668937683
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 04m 33s
+
+Search: Running Trial #4
+
+Value             |Best Value So Far |Hyperparameter
+0.1               |0.2               |spatial_dropout
+0.2               |0.2               |dropout
+128               |128               |dense_units
+0.0001            |1e-05             |l2
+0.0024372         |0.002459          |lr
+0.0001            |0.0001            |weight_decay
+32                |128               |rnn_units
+1                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 18s - 288ms/step - accuracy: 0.6761 - auc: 0.7522 - loss: 0.6141 - val_accuracy: 0.8364 - val_auc: 0.9148 - val_loss: 0.4134
+Epoch 2/2
+63/63 - 20s - 320ms/step - accuracy: 0.8257 - auc: 0.9064 - loss: 0.4172 - val_accuracy: 0.8639 - val_auc: 0.9391 - val_loss: 0.3519
+
+Trial 4 Complete [00h 00m 42s]
+val_accuracy: 0.8638563752174377
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 05m 15s
+
+Search: Running Trial #5
+
+Value             |Best Value So Far |Hyperparameter
+0.4               |0.2               |spatial_dropout
+0.3               |0.2               |dropout
+64                |128               |dense_units
+0.0001            |1e-05             |l2
+0.001957          |0.002459          |lr
+0.0001            |0.0001            |weight_decay
+32                |128               |rnn_units
+2                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 38s - 609ms/step - accuracy: 0.6280 - auc: 0.6948 - loss: 0.6655 - val_accuracy: 0.7846 - val_auc: 0.9010 - val_loss: 0.4885
+Epoch 2/2
+63/63 - 29s - 457ms/step - accuracy: 0.7950 - auc: 0.8758 - loss: 0.4740 - val_accuracy: 0.8633 - val_auc: 0.9355 - val_loss: 0.3659
+
+Trial 5 Complete [00h 01m 08s]
+val_accuracy: 0.8632513284683228
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 06m 23s
+
+Search: Running Trial #6
+
+Value             |Best Value So Far |Hyperparameter
+0.1               |0.2               |spatial_dropout
+0.3               |0.2               |dropout
+128               |128               |dense_units
+0                 |1e-05             |l2
+0.0018563         |0.002459          |lr
+0.0001            |0.0001            |weight_decay
+64                |128               |rnn_units
+1                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 29s - 460ms/step - accuracy: 0.6950 - auc: 0.7778 - loss: 0.5654 - val_accuracy: 0.7910 - val_auc: 0.9181 - val_loss: 0.4370
+Epoch 2/2
+63/63 - 38s - 597ms/step - accuracy: 0.8310 - auc: 0.9112 - loss: 0.3793 - val_accuracy: 0.8683 - val_auc: 0.9415 - val_loss: 0.3149
+
+Trial 6 Complete [00h 01m 07s]
+val_accuracy: 0.8682936429977417
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 07m 30s
+
+Search: Running Trial #7
+
+Value             |Best Value So Far |Hyperparameter
+0.1               |0.2               |spatial_dropout
+0.2               |0.2               |dropout
+64                |128               |dense_units
+0.0001            |1e-05             |l2
+0.0010566         |0.002459          |lr
+0.01              |0.0001            |weight_decay
+64                |128               |rnn_units
+1                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 32s - 505ms/step - accuracy: 0.6616 - auc: 0.7291 - loss: 0.6591 - val_accuracy: 0.8173 - val_auc: 0.8956 - val_loss: 0.4675
+Epoch 2/2
+63/63 - 26s - 405ms/step - accuracy: 0.8025 - auc: 0.8820 - loss: 0.4688 - val_accuracy: 0.8524 - val_auc: 0.9268 - val_loss: 0.3875
+
+Trial 7 Complete [00h 01m 13s]
+val_accuracy: 0.8523598313331604
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 08m 44s
+
+Search: Running Trial #8
+
+Value             |Best Value So Far |Hyperparameter
+0.2               |0.2               |spatial_dropout
+0.3               |0.2               |dropout
+32                |128               |dense_units
+1e-05             |1e-05             |l2
+0.00042198        |0.002459          |lr
+0.01              |0.0001            |weight_decay
+128               |128               |rnn_units
+2                 |1                 |rnn_layers
+
+Epoch 1/2
+63/63 - 100s - 2s/step - accuracy: 0.6208 - auc: 0.6873 - loss: 0.6548 - val_accuracy: 0.7487 - val_auc: 0.8814 - val_loss: 0.5200
+Epoch 2/2
+63/63 - 93s - 1s/step - accuracy: 0.7922 - auc: 0.8645 - loss: 0.4715 - val_accuracy: 0.8399 - val_auc: 0.9163 - val_loss: 0.3977
+
+Trial 8 Complete [00h 03m 13s]
+val_accuracy: 0.8398547768592834
+
+Best val_accuracy So Far: 0.8699072003364563
+Total elapsed time: 00h 11m 57s
+hyper-parameters: {'spatial_dropout': 0.2, 'dropout': 0.2, 'dense_units': 128, 'l2': 1e-05, 'lr': 0.002459032265644946, 'weight_decay': 0.0001, 'rnn_units': 128, 'rnn_layers': 1}
+Epoch 1/5
+310/310 - 215s - 694ms/step - accuracy: 0.8254 - auc: 0.9124 - loss: 0.3830 - val_accuracy: 0.8965 - val_auc: 0.9616 - val_loss: 0.2665 - learning_rate: 0.0025
+Epoch 2/5
+310/310 - 263s - 847ms/step - accuracy: 0.8903 - auc: 0.9568 - loss: 0.2773 - val_accuracy: 0.8975 - val_auc: 0.9680 - val_loss: 0.2561 - learning_rate: 0.0025
+Epoch 3/5
+310/310 - 274s - 883ms/step - accuracy: 0.9134 - auc: 0.9702 - loss: 0.2345 - val_accuracy: 0.9135 - val_auc: 0.9716 - val_loss: 0.2395 - learning_rate: 0.0025
+Epoch 4/5
+310/310 - 203s - 655ms/step - accuracy: 0.9242 - auc: 0.9765 - loss: 0.2123 - val_accuracy: 0.9119 - val_auc: 0.9731 - val_loss: 0.2517 - learning_rate: 0.0025
+Epoch 5/5
+310/310 - 199s - 643ms/step - accuracy: 0.9440 - auc: 0.9861 - loss: 0.1681 - val_accuracy: 0.9020 - val_auc: 0.9734 - val_loss: 0.2827 - learning_rate: 0.0012
+Epoch 1/2
+310/310 - 290s - 935ms/step - accuracy: 0.9362 - auc: 0.9823 - loss: 0.1832 - val_accuracy: 0.9223 - val_auc: 0.9749 - val_loss: 0.2227 - learning_rate: 2.4590e-04
+Epoch 2/2
+310/310 - 340s - 1s/step - accuracy: 0.9552 - auc: 0.9891 - loss: 0.1443 - val_accuracy: 0.9236 - val_auc: 0.9755 - val_loss: 0.2236 - learning_rate: 2.4590e-04
+{
+  "accuracy": 0.9232,
+  "precision": 0.9247,
+  "recall": 0.9221,
+  "f1": 0.9234,
+  "roc_auc": 0.9771,
+  "confusion_matrix": {
+    "tn": 2283,
+    "fp": 187,
+    "fn": 194,
+    "tp": 2295
+  },
+  "n": 4959
+}

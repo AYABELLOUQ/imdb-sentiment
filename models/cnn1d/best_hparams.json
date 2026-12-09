@@ -1,0 +1,15 @@
+{
+  "spatial_dropout": 0.3,
+  "dropout": 0.2,
+  "dense_units": 64,
+  "l2": 0.0,
+  "lr": 0.002319,
+  "weight_decay": 0.001,
+  "filters": 128,
+  "kernel_sizes": [
+    3,
+    4,
+    5
+  ],
+  "conv_layers": 1
+}

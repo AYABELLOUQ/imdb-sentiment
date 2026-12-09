@@ -1,0 +1,8 @@
+run,accuracy,f1,roc_auc,embedding,params,train_min
+baseline_tfidf,0.9155,0.9167,0.9721,tf-idf,,
+bigru,0.9232,0.9234,0.9771,w2v,12396033.0,30.0
+bilstm,0.9113,0.9135,0.9723,w2v,12101889.0,11.0
+cnn1d/ablation_random_emb,0.902,0.8994,0.9677,random,12487041.0,17.2
+cnn1d/ablation_w2v_frozen,0.9046,0.9072,0.9683,w2v_frozen,12487041.0,17.3
+cnn1d,0.9129,0.9131,0.9724,w2v,12487041.0,19.2
+transformer,0.8853,0.8838,0.956,w2v,12358657.0,56.4

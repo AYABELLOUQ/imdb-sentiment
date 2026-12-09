@@ -1,0 +1,50 @@
+{
+  "model": "transformer",
+  "embedding_mode": "w2v",
+  "embedding": "word2vec-google-news-300",
+  "w2v_vocab_coverage": 0.906,
+  "trainable_params_final": 12358657,
+  "total_params": 12358657,
+  "hyperparameters": {
+    "spatial_dropout": 0.1,
+    "dropout": 0.30000000000000004,
+    "dense_units": 64,
+    "l2": 0.0,
+    "lr": 0.0011435980001595588,
+    "weight_decay": 0.0001,
+    "d_model": 128,
+    "num_heads": 4,
+    "num_blocks": 2,
+    "ff_dim": 256,
+    "attn_dropout": 0.0
+  },
+  "tuning": {
+    "method": "Bayesian optimisation (Keras Tuner)",
+    "trials": 8,
+    "train_subset": 8000,
+    "epochs_per_trial": 2,
+    "best_val_accuracy": 0.8632513284683228,
+    "search_minutes": 23.3
+  },
+  "epochs_run": 7,
+  "train_minutes_cpu": 56.4,
+  "inference_ms_per_review_cpu": 4.136,
+  "val": {
+    "accuracy": 0.8943,
+    "roc_auc": 0.9595
+  },
+  "test": {
+    "accuracy": 0.8853,
+    "precision": 0.8987,
+    "recall": 0.8694,
+    "f1": 0.8838,
+    "roc_auc": 0.956,
+    "confusion_matrix": {
+      "tn": 2226,
+      "fp": 244,
+      "fn": 325,
+      "tp": 2164
+    },
+    "n": 4959
+  }
+}

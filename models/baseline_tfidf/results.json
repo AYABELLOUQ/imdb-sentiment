@@ -1,0 +1,10 @@
+{
+  "model": "tfidf_logreg",
+  "C": 4,
+  "val_accuracy": 0.9133,
+  "test": {
+    "accuracy": 0.9155,
+    "f1": 0.9167,
+    "roc_auc": 0.9721
+  }
+}
